@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BoxShop — Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">BoxShop</a>
+
+      <form class="search" action="#" role="search">
+        <input type="search" placeholder="Search products, e.g. sneakers" aria-label="Search products" />
+        <button type="submit" aria-label="Search">Search</button>
+      </form>
+
+      <nav class="nav">
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="#" class="cart" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12L4 2H1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1" fill="currentColor"/>
+          </svg>
+          <span class="cart-count">3</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <aside class="sidebar">
+      <div class="box">
+        <h3>Categories</h3>
+        <ul class="filters">
+          <li><a href="collections.html">All</a></li>
+          <li><a href="collections.html#shoes">Shoes</a></li>
+          <li><a href="collections.html#apparel">Apparel</a></li>
+          <li><a href="collections.html#accessories">Accessories</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="product-area">
+      <div class="toolbar">
+        <h2>Featured Products</h2>
+        <div class="sort">
+          <label>
+            Sort:
+            <select>
+              <option>Popular</option>
+              <option>Newest</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="products-grid">
+     
+        <article class="product-card box">
+          <div class="product-media">
+            <img src="https://picsum.photos/seed/101/600/400" alt="Running shoes">
+            <span class="badge">New</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Aero Running Shoes</h3>
+            <p class="product-desc">Lightweight shoes built for speed and comfort.</p>
+            <div class="product-meta">
+              <span class="price">$89.00</span>
+              <span class="rating">★★★★☆</span>
+            </div>
+            <button class="btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card box">
+          <div class="product-media">
+            <img src="https://picsum.photos/seed/102/600/400" alt="Casual sneakers">
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Weekend Sneakers</h3>
+            <p class="product-desc">Casual and comfortable for everyday wear.</p>
+            <div class="product-meta">
+              <span class="price">$59.00</span>
+              <span class="rating">★★★☆☆</span>
+            </div>
+            <button class="btn secondary">View</button>
+          </div>
+        </article>
+
+        <article class="product-card box">
+          <div class="product-media">
+            <img src="https://picsum.photos/seed/103/600/400" alt="Hoodie">
+            <span class="badge sale">-20%</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Cozy Hoodie</h3>
+            <p class="product-desc">Warm, soft, and perfect for cool evenings.</p>
+            <div class="product-meta">
+              <span class="price"><del>$80</del> $64</span>
+              <span class="rating">★★★★★</span>
+            </div>
+            <button class="btn">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="cart-aside">
+      <div class="box sticky-cart">
+        <h3>Your Cart</h3>
+        <ul class="cart-items">
+          <li>
+            <img src="https://picsum.photos/seed/101/80/60" alt="">
+            <div>
+              <strong>Aero Running Shoes</strong>
+              <div class="muted">Qty 1 — $89.00</div>
+            </div>
+            <div class="muted">$89</div>
+          </li>
+        </ul>
+
+        <div class="cart-total">
+          <div>Subtotal</div>
+          <div class="price-strong">$89.00</div>
+        </div>
+        <button class="btn full">Checkout</button>
+        <p class="muted small">Shipping and taxes calculated at checkout.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 BoxShop -Qadeer Qais
+        
+      </div>
+      <div class="muted">Built with HTML & CSS — demo layout</div>
+    </div>
+  </footer>
+</body>
+</html>

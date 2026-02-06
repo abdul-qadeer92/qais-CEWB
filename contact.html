@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BoxShop — Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">BoxShop</a>
+
+      <form class="search" action="#" role="search">
+        <input type="search" placeholder="Search products, e.g. sneakers" aria-label="Search products" />
+        <button type="submit" aria-label="Search">Search</button>
+      </form>
+
+      <nav class="nav">
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="#" class="cart" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12L4 2H1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1" fill="currentColor"/>
+          </svg>
+          <span class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="margin-top:28px; margin-bottom:28px;">
+    <div class="box" style="max-width:700px;margin:auto">
+      <h1>Contact Us</h1>
+      <p class="muted">Have a question or feedback? Send us a message.</p>
+
+      <form action="#" method="post" style="display:grid;gap:10px;margin-top:12px">
+        <input type="text" name="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06)">
+        <input type="email" name="email" placeholder="Email address" required style="padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06)">
+        <textarea name="message" rows="6" placeholder="Your message" style="padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06)"></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 BoxShop</div>
+      <div class="muted">Contact</div>
+    </div>
+  </footer>
+</body>
+</html>
